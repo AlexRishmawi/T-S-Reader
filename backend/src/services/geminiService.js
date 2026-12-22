@@ -29,6 +29,7 @@ Format your response using simple Markdown with these exact sections (omit a sec
 ### User Rights
 * Mention key user entitlements, such as content ownership, data deletion options, or opt-out rights.
 
+Write every bullet as "* **Short label:** explanation", with a label of 2 to 5 words and an explanation of one or two plain sentences.
 Keep points direct, easy to scan, and focused on potential user risks.
 `;
 
